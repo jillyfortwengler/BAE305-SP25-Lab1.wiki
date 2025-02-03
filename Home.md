@@ -7,7 +7,29 @@ Lauren Kargas and Jillian Fortwengler
 The purpose of this lab is to become familiar with the procedures of
 
 ## Methods
--	Engineering documentation necessary to repeat the project (drawings/pictures)
+In this section, we will detail the procedures and equipment required to successfully replicate this experiment and the results accompanying it. 
+### Equipment
+To properly execute this lab exercise, the following equipment is required.
+* A Digital Multimeter
+* A Function Generator
+* An Oscilloscope
+* A computer with access to the internet
+* Four different resistors (any value)
+* Four different capacitors (any value, at least one electrolytic)
+* A DC Power supply
+* A 10KΩ resistor
+
+### Procedure
+Procedure for this lab is split into four tests - Test 1, in which the student will determine the resistance of four resistors, Test 2, in which the student will determine the capacitance of four capacitors, Test 3, where the student is asked to verify the voltage output of the DCPS, and Test 4, in which the student is required to measure and verify the function generator output.
+
+**Test 1**
+
+**Test 2**
+
+**Test 3**
+
+**Test 4**
+
 ## Results
 ### Objective 1:
 ## Discussion
