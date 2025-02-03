@@ -51,25 +51,25 @@ The following charts were utilized in this lab: Resistor and Capacitor Identific
 **Test 1**
 
 Each resistor was measured using the DMM. These values were compared to the color code and referenced to the chart in Procedures. Resistor 1 was found to be out of its expected range. The DMM resistance error was tested by touching each probe to one another to measure a value of +0.2 Ohms. With this error subtracted from Resistor 1 the resistor's readings were still skewed, so it was thrown away by Dr. Jarro. Resistors two through four were measured within their specified range and verified by their color coding.
+
 ![image](https://github.com/user-attachments/assets/4d850fac-f2e0-4763-9978-52327509457d)
 
 
 **Test 2**
 
 Each capacitor was measured using the DMM in Farads. The measured values were compared to the labels printed on the capacitor. All capacitors except capacitor three were measured in their specified range. It was found the multimeter used was not able to measure such small capacitance of 22pF and produced an error shown in the table. 
+
 ![image](https://github.com/user-attachments/assets/96782f5d-0d42-4ad7-a09f-2d29c56241e1)
 
 
 **Test 3**
 
-After identifying the settings and controls of the D.C. power supply the voltages were checked using the DMM. 
+After identifying the settings and controls of the D.C. power supply the voltages were checked using the DMM. The results of this test conclude the voltage supply does not provide the exact specified voltage. There is some error in the output of the machine. 
+
 ![image](https://github.com/user-attachments/assets/fafc6e82-e0c2-40fe-946a-e8829e801715)
 
 
 **Test 4**
+The amplitude and frequency of 2kHz sine wave produced by the function generator with a 10kOhm resistor was measured using the oscilloscope. 
 
 ![image](https://github.com/user-attachments/assets/6b1b39d5-348e-44db-a19b-72d5f848f3cc)
-
-
-## Discussion
-## Conclusion
