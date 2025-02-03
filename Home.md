@@ -70,6 +70,10 @@ After identifying the settings and controls of the D.C. power supply the voltage
 
 
 **Test 4**
-The amplitude and frequency of 2kHz sine wave produced by the function generator with a 10kOhm resistor was measured using the oscilloscope. 
+
+The amplitude and frequency of 2kHz sine wave produced by the function generator with a 10kOhm resistor was measured using the oscilloscope. We measured the amplitude and frequency in four different methods. We measured the voltage with a 10x multiplier which skewed our results by a factor of 10. 
 
 ![image](https://github.com/user-attachments/assets/6b1b39d5-348e-44db-a19b-72d5f848f3cc)
+
+# Discussion
+# Conclusion
