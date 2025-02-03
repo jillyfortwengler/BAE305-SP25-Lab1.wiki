@@ -30,16 +30,18 @@ The following charts were utilized in this lab: Resistor and Capacitor Identific
 > 
 **Test 1**
 1. Gather the four resistors and use the resistance chart given above to calculate the expected resistance and the maximum/minimum resistance within tolerance. 
-2. Use the Fluke DMM provided to determine the measured resistance of each. You will do this by first hooking up the black lead into the COM jack, then inserting the red lead into the VΩ jack and hooking the other end of both leads to opposite ends of the resistor. Turn the resistor dial to the VΩ setting, and read the measured resistance. 
+2. Use the Fluke DMM provided to determine the measured resistance of each. Turn the resistor dial to the VΩ setting, and read the measured resistance. 
 3. Organize your data in a table (shown below in our Results section). 
 
 **Test 2**
 1. Gather the four capacitors (be sure to differentiate between the electrolytic and the three non-electrolytic capacitors) and use the capacitance chart given above to calculate the expected capacitance and the maximum/minimum capacitance within tolerance. 
-2. Use the Fluke DMM provided to determine the measured capacitance of each. You will do this by keeping the leads in the same jacks used to measure resistance, but changing the dial to the Capacitance Measurement mode. 
+2. Use the Fluke DMM provided to determine the measured capacitance of each. You will do this by changing the dial to the Capacitance Measurement mode. 
 3. Organize your data in a table (shown below in our Results section). 
 
 **Test 3**
-1. b 
+1. This test is to evaluate whether the reading on the DCPS accurately reflects the voltage output. Plug in the DC Power Source (DCPS) and set it at the minimum voltage, then use the Fluke DMM to measure the actual voltage. Put the values in a table for comparison. 
+2. Change the voltage to +1.5, +7.0, and +12.0V, and record the respective values with the Fluke DMM in comparison in the table. 
+3. Use the switch on the back of the DCPS to turn on the 3.3/5V setting and measure the respective voltages.
 
 **Test 4**
 1. h
