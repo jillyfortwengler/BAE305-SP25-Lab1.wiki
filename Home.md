@@ -23,12 +23,16 @@ To properly execute this lab exercise, the following equipment is required.
 Procedure for this lab is split into four tests - Test 1, in which the student will determine the resistance of four resistors, Test 2, in which the student will determine the capacitance of four capacitors, Test 3, where the student is asked to verify the voltage output of the DCPS, and Test 4, in which the student is required to measure and verify the function generator output.
 
 **Test 1**
+1. S
 
 **Test 2**
+1. r
 
 **Test 3**
+1. b 
 
 **Test 4**
+1. h
 
 ## Results
 ### Objective 1:
