@@ -23,17 +23,20 @@ To properly execute this lab exercise, the following equipment is required.
 Procedure for this lab is split into four tests - Test 1, in which the student will determine the resistance of four resistors, Test 2, in which the student will determine the capacitance of four capacitors, Test 3, where the student is asked to verify the voltage output of the DCPS, and Test 4, in which the student is required to measure and verify the function generator output.
 
 The following charts were utilized in this lab: Resistor and Capacitor Identification 
+
 <img width="633" alt="Screenshot 2025-02-02 at 10 05 38 PM" src="https://github.com/user-attachments/assets/4a8827e6-21e9-49b2-a737-de7712c88a00" />
 <img width="550" alt="Screenshot 2025-02-02 at 10 05 53 PM" src="https://github.com/user-attachments/assets/86b31f8c-d780-4b8f-99e9-1788a1c619bb" />
 
-
+> 
 **Test 1**
 1. Gather the four resistors and use the resistance chart given above to calculate the expected resistance and the maximum/minimum resistance within tolerance. 
-2. Use the Fluke DMM provided to determine the measured resistance of each. You will do this by first hooking up the black lead into the COM jack, then inserting the red lead into the VΩ jack and hooking the other end of both leads to opposite ends of the resistor. 
+2. Use the Fluke DMM provided to determine the measured resistance of each. You will do this by first hooking up the black lead into the COM jack, then inserting the red lead into the VΩ jack and hooking the other end of both leads to opposite ends of the resistor. Turn the resistor dial to the VΩ setting, and read the measured resistance. 
 3. Organize your data in a table (shown below in our Results section). 
 
 **Test 2**
-1. r
+1. Gather the four capacitors (be sure to differentiate between the electrolytic and the three non-electrolytic capacitors) and use the capacitance chart given above to calculate the expected capacitance and the maximum/minimum capacitance within tolerance. 
+2. Use the Fluke DMM provided to determine the measured capacitance of each. You will do this by keeping the leads in the same jacks used to measure resistance, but changing the dial to the Capacitance Measurement mode. 
+3. Organize your data in a table (shown below in our Results section). 
 
 **Test 3**
 1. b 
