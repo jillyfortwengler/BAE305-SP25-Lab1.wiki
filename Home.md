@@ -4,7 +4,7 @@ Lauren Kargas and Jillian Fortwengler
 
 2/3/2025
 ##  Introduction
-The purpose of this lab is to become familiar with the procedures of
+The purpose of this lab is to become familiar with the procedures of the digital multimeter (DMM), oscilloscope, function generator, and Direct Current Power Supply (DCPS). Three of the four resistors measured using the DMM recorded within the expected resistance range and three of the four capacitors were measured within the expected capacitance range. Errors were found due to sensitivity and error within the DMM. The readings of the D.C. voltage were close to expected with small variation. The oscilloscope observed the signal from the function generator and measured amplitude and frequency. This lab also introduced GitHub so the report could be posted to the site for collaboration.
 
 ## Methods
 In this section, we will detail the procedures and equipment required to successfully replicate this experiment and the results accompanying it. 
