@@ -76,4 +76,13 @@ The amplitude and frequency of 2kHz sine wave produced by the function generator
 ![image](https://github.com/user-attachments/assets/6b1b39d5-348e-44db-a19b-72d5f848f3cc)
 
 # Discussion
+
+Overall, with a few exceptions, the instruments agreed with the expected values of resistors and capacitors. When using the DMM 3/4 resistors agreed with the instrument. The DMM measured +0.2 Ohm error which was accounted for in the measurements. The third resistor was found out of range and noted to be incorrect (even with the error subtracted). 3/4 capacitors were measured that matched the reading of the DMM. The multimeter was not sensitive enough to measure our smallest capacitor so the reading was skewed. 
+
+Polarity does not affect the measurement of the electrolytic capacitor, but can affect a circuit when the terminals are placed out of order. There is a positive and negative terminal of the capacitor which makes it polarized. 
+
+When testing the D.C. Power Supply, the measurements matched the readings of the DMM. We noted some error in the readings which concludes the power supply does not emit the exact specified quantity but the readings were close. The most error observed in the D.C. power supply was +0.227V from the 5V output. 
+
+While measuring the amplitude and frequency of the sine wave on the oscilloscope the instruments did not agree. After analyzing the results and consulting with Dr. Jarro, we concluded an error made on our part. We measured withe voltage set to 10V instead of 1V which multiplied our values by 10. The frequencies measured were all in a close range except the DMM. We noted earlier we found error in the DMM measurements. The oscilloscope agreed with each method of measuring squares, cursors, and measure feature. The DMM was close to the oscilloscope value but differed by +0.817kHz. 
+
 # Conclusion
